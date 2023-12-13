@@ -17,32 +17,33 @@
 # Project File Structure
 The project will be modular, with a clear separation of concerns for maintainability and scalability.
 
-`theometrics_telegram_bot/`
-`├── bot/`
-`│   ├── __init__.py`
-`│   ├── main.py                # Main bot functionality`
-`│   ├── commands.py            # Command definitions and handlers`
-`│   ├── conversation_handler.py# Natural language processing integration`
-`│   └── utils.py               # Utility functions`
-`├── integrations/`
-`│   ├── __init__.py`
-`│   ├── aws_services.py        # AWS Lambda, S3, AppSync integrations`
-`│   ├── pinecone_db.py         # Pinecone database integration`
-`│   ├── redis_cache.py         # Redis caching functionalities`
-`│   └── jira_api.py            # Jira API integration`
-`├── models/`
-`│   ├── __init__.py`
-`│   ├── user.py                # User model`
-`│   ├── project.py             # Project model`
-`│   └── task.py                # Task model`
-`├── tests/`
-`│   ├── __init__.py`
-`│   ├── test_bot.py`
-`│   ├── test_integrations.py`
-`│   └── test_models.py`
-`├── Dockerfile`
-`├── requirements.txt`
-`└── README.md`
+theometrics_telegram_bot/
+├── bot/
+│   ├── __init__.py
+│   ├── main.py                # Main bot functionality
+│   ├── commands.py            # Command definitions and handlers
+│   ├── conversation_handler.py# Natural language processing integration
+│   └── utils.py               # Utility functions
+├── integrations/
+│   ├── __init__.py
+│   ├── aws_services.py        # AWS Lambda, S3, AppSync integrations
+│   ├── pinecone_db.py         # Pinecone database integration
+│   ├── redis_cache.py         # Redis caching functionalities
+│   └── jira_api.py            # Jira API integration
+├── models/
+│   ├── __init__.py
+│   ├── user.py                # User model
+│   ├── project.py             # Project model
+│   └── task.py                # Task model
+├── tests/
+│   ├── __init__.py
+│   ├── test_bot.py
+│   ├── test_integrations.py
+│   └── test_models.py
+├── Dockerfile
+├── requirements.txt
+└── README.md
+
 
 # Bot Actions
 
