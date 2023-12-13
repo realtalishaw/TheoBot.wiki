@@ -20,7 +20,7 @@
 ## Project File Structure
 The project will be modular, with a clear separation of concerns for maintainability and scalability.
 
-\`\`\`
+```
 theometrics_telegram_bot/
 ├── bot/
 │   ├── __init__.py
@@ -53,7 +53,7 @@ theometrics_telegram_bot/
 ├── Dockerfile
 ├── requirements.txt
 └── README.md
-\`\`\`
+```
 
 ## Bot Actions
 
